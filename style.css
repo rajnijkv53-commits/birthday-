@@ -1,0 +1,399 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:
+    linear-gradient(135deg,#ffd6e7,#fff1f7);
+
+    overflow-x:hidden;
+    color:#6b2345;
+
+}
+
+
+
+section{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+
+}
+
+
+.hidden{
+
+    display:none !important;
+
+}
+
+
+/* Heading */
+
+.title{
+
+    font-family:'Dancing Script',cursive;
+    font-size:45px;
+    color:#ff4f8b;
+    margin-bottom:30px;
+    text-align:center;
+
+}
+
+
+
+/* Password */
+
+.loginBox{
+
+    background:rgba(255,255,255,.65);
+    backdrop-filter:blur(15px);
+    padding:35px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(255,79,139,.25);
+
+}
+
+
+.loginBox h1{
+
+    font-family:'Dancing Script',cursive;
+    color:#ff4f8b;
+    font-size:42px;
+
+}
+
+
+.loginBox input{
+
+    width:250px;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    outline:none;
+    border-radius:25px;
+    text-align:center;
+    font-size:16px;
+
+}
+
+
+
+button{
+
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4f8b;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* Gift Box */
+
+
+.giftContainer{
+
+    display:flex;
+    gap:40px;
+    flex-wrap:wrap;
+    justify-content:center;
+
+}
+
+
+.gift{
+
+    width:170px;
+    height:170px;
+    background:rgba(255,255,255,.7);
+    border-radius:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    cursor:pointer;
+    box-shadow:0 10px 30px rgba(0,0,0,.12);
+    transition:.5s;
+
+}
+
+
+.gift:hover{
+
+    transform:translateY(-15px) rotate(3deg);
+
+}
+
+
+.giftIcon{
+
+    font-size:70px;
+
+}
+
+
+
+/* Birthday Card */
+
+
+.birthdayCard{
+
+    max-width:600px;
+    background:white;
+    padding:35px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 10px 40px rgba(255,79,139,.3);
+
+}
+
+
+.birthdayCard h1{
+
+    font-family:'Dancing Script',cursive;
+    color:#ff4f8b;
+    font-size:42px;
+
+}
+
+
+.duduSticker{
+
+    width:150px;
+    margin:20px;
+
+}
+
+
+.fireworks{
+
+    font-size:45px;
+    animation:boom 1s infinite;
+
+}
+
+
+@keyframes boom{
+
+    50%{
+        transform:scale(1.3);
+    }
+
+}
+
+
+
+/* Love Letter */
+
+
+.letterBox{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+
+.sideDudu{
+
+    width:130px;
+    animation:bounce 2s infinite;
+
+}
+
+
+@keyframes bounce{
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+}
+
+
+
+/* Old Paper */
+
+.paper{
+
+    width:350px;
+    max-height:650px;
+    overflow:auto;
+
+    padding:35px;
+
+
+    background:
+
+    linear-gradient(
+    120deg,
+    #fff5d9,
+    #f5dfad
+    );
+
+
+    border-radius:8px;
+
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.25);
+
+
+    border:1px solid #e4c98b;
+
+
+    animation:letterShow 1s ease;
+
+
+}
+
+
+@keyframes letterShow{
+
+    from{
+
+        opacity:0;
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+.paper h2{
+
+    text-align:center;
+    color:#d14b7b;
+    font-family:'Dancing Script',cursive;
+    font-size:35px;
+
+}
+
+
+
+.paper p{
+
+    font-family:'Dancing Script',cursive;
+    font-size:22px;
+    line-height:1.7;
+    color:#5a2940;
+
+}
+
+
+
+/* Floating Hearts */
+
+
+.heart{
+
+    position:fixed;
+    bottom:-20px;
+    animation:float 6s linear infinite;
+    z-index:-1;
+
+}
+
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(0);
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-110vh);
+        opacity:0;
+
+    }
+
+}
+
+
+
+/* Mobile */
+
+
+@media(max-width:600px){
+
+
+.title{
+
+    font-size:35px;
+
+}
+
+
+.letterBox{
+
+    gap:5px;
+
+}
+
+
+.sideDudu{
+
+    width:70px;
+
+}
+
+
+.paper{
+
+    width:280px;
+    padding:25px;
+
+}
+
+
+.paper p{
+
+    font-size:19px;
+
+}
+
+
+}
